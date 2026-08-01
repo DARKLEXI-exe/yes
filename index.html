@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Friendship Day ❤️ | For Avnii Hema 🌸</title>
+    <meta name="description" content="A cute, wholesome, scrapbook website for my best friend Avnii Hema. Happy Friendship Day!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@600;700&family=Fredoka:wght@400;600&family=Outfit:wght@300;400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas for Floating Particle Background (Hearts, Petals, Sparkles) -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Trail Cursor Hearts Container -->
+    <div id="cursor-container"></div>
+
+    <!-- Music Player Floating Widget -->
+    <div class="music-widget" id="music-widget">
+        <button class="music-toggle-btn" id="music-toggle-btn" aria-label="Toggle Background Music">
+            <span class="music-icon" id="music-icon">🎵</span>
+            <span class="music-text" id="music-text">Play Sound</span>
+            <div class="sound-wave" id="sound-wave">
+                <span></span><span></span><span></span>
+            </div>
+        </button>
+    </div>
+
+    <!-- Navigation / Header Bar -->
+    <header class="navbar">
+        <div class="nav-brand">Avnii & Vighnesh 🦬❤️</div>
+        <nav class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#letter-1">Best Friend Day</a>
+            <a href="#buffalo-section">Buffalo Wall</a>
+            <a href="#things-i-miss">Things I Miss</a>
+            <a href="#letter-2">Miss You</a>
+            <a href="#letter-3">Request</a>
+            <a href="#fun-zone">Fun Zone</a>
+            <a href="#final-letter">Final Note</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+
+        <!-- ================= HERO SECTION ================= -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content glass-card">
+                <div class="hero-badge">🌸 Friendship Scrapbook 🌸</div>
+                <h1 class="hero-title">Happy Friendship Day ❤️</h1>
+                <h2 class="hero-subtitle">For My Favorite Human,<br><span class="highlight-name">Avnii Hema 🌸</span></h2>
+                <p class="hero-prompt">"Click the heart below."</p>
+
+                <!-- Glowing Heart Scroll Button -->
+                <button class="glowing-heart-btn" id="hero-heart-btn" aria-label="Scroll to First Letter">
+                    <svg class="heart-svg" viewBox="0 0 24 24">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                    <span class="heart-pulse-ring"></span>
+                </button>
+
+                <div class="scroll-indicator">
+                    <span>Scroll down for magic</span>
+                    <div class="chevron">↓</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Floating Sticky Note 1 -->
+        <div class="sticky-note sticky-1" style="--rotation: -4deg;">
+            <div class="pin">📌</div>
+            <p>💌 You're appreciated.</p>
+        </div>
+
+        <!-- ================= LETTER 1 SECTION ================= -->
+        <section id="letter-1" class="letter-section scroll-reveal">
+            <div class="section-tag">💌 Letter 1</div>
+            <h2 class="section-heading">Best Friend Day</h2>
+            
+            <div class="envelope-wrapper" id="envelope-1">
+                <div class="envelope-back"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-pocket"></div>
+                
+                <div class="letter-paper realistic-paper">
+                    <div class="stamp">🦬❤️</div>
+                    <div class="paper-header">
+                        <div class="date-tag">August 2026</div>
+                        <h3 class="paper-title">Hey Avnii,</h3>
+                    </div>
+                    
+                    <div class="letter-body typewriter-container" id="typewriter-1">
+                        <p>I know it's Friendship Day, and technically I should be wishing you...</p>
+                        <p>But you know what?</p>
+                        <p>I don't think I need a special day to remind you that you're my best friend.</p>
+                        <p>So... let's just pretend today is <strong>Best Friend Day</strong>, because that title suits you way better. ❤️</p>
+                        <p>I don't know how you managed to become such an important part of my life, but somehow you did. You turned ordinary conversations into memories I'll always smile about. Whether we were talking about something serious or just being complete idiots, every moment somehow became special because it was with you.</p>
+                        <p>Thank you for listening when I needed someone, for making me laugh without even trying, for understanding me when I couldn't explain myself properly, and for simply being yourself. You're one of those rare people who make others feel comfortable just by being around.</p>
+                        <p>Life changes, people come and go, and everyone gets busy with their own paths. But if there's one thing I genuinely hope never changes, it's this friendship. I hope years from now we can still laugh at the same silly jokes, tease each other for no reason, and be there whenever one of us needs the other.</p>
+                        <p>People say everyone is replaceable.</p>
+                        <p>I disagree.</p>
+                        <p>Because if I lost <strong>my buffalo</strong>, where exactly am I supposed to find another one?</p>
+                        <p>There are billions of people in the world, but only one Avnii.</p>
+                        <p>You're weird. You're dramatic. You're stubborn. You're slightly impossible.</p>
+                        <p>But you're <strong>my best friend.</strong></p>
+                        <p class="letter-closing">Happy Best Friend Day, Buffalo. ❤️</p>
+                        <p class="letter-signature">--- Your forever annoying best friend.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="envelope-hint">✨ Click envelope to open / close letter ✨</div>
+        </section>
+
+        <!-- Floating Sticky Note 2 -->
+        <div class="sticky-note sticky-2" style="--rotation: 5deg;">
+            <div class="washi-tape"></div>
+            <p>🌸 Drink water, Buffalo.</p>
+        </div>
+
+        <!-- ================= BUFFALO WALL SECTION ================= -->
+        <section id="buffalo-section" class="scrapbook-section scroll-reveal">
+            <div class="section-tag">🦬 Scrapbook Wall</div>
+            <h2 class="section-heading">Buffalo Notes & Official Records</h2>
+            
+            <div class="scrapbook-grid">
+
+                <!-- Buffalo Certificate Card -->
+                <div class="scrapbook-card certificate-card">
+                    <div class="card-washi"></div>
+                    <div class="cert-header">
+                        <span class="cert-seal">🏅</span>
+                        <h3>Official Buffalo Certificate</h3>
+                    </div>
+                    <div class="cert-body">
+                        <div class="cert-row"><strong>Owner:</strong> <span>Vighnesh</span></div>
+                        <div class="cert-row"><strong>Buffalo:</strong> <span>Avnii</span></div>
+                        <div class="cert-row"><strong>Status:</strong> <span class="badge-status">Forever Protected ❤️</span></div>
+                    </div>
+                    <div class="cert-footer">Certified & Stamp Approved 🦬✨</div>
+                </div>
+
+                <!-- Species Card -->
+                <div class="scrapbook-card species-card">
+                    <div class="pin">📌</div>
+                    <div class="species-badge">Rarest Specimen</div>
+                    <h3>Cute Buffalo (Avnius Hemacus)</h3>
+                    <div class="species-stat">
+                        <span class="stat-label">Global Population:</span>
+                        <span class="stat-value">1</span>
+                    </div>
+                    <p class="species-desc">Scientists discovered the world's rarest and most dramatic species on Earth.</p>
+                </div>
+
+                <!-- Warning Notice Card -->
+                <div class="scrapbook-card warning-card">
+                    <div class="card-washi warning-washi"></div>
+                    <h3>⚠️ Official Warning Label</h3>
+                    <p class="warning-text">If found wandering around being dramatic, please return this buffalo to her best friend.</p>
+                </div>
+
+                <!-- Buffalo Truths Card -->
+                <div class="scrapbook-card truths-card">
+                    <div class="pin">📌</div>
+                    <h3>The Buffalo Facts 📜</h3>
+                    <ul class="bullet-list">
+                        <li>Congratulations! Out of 8 billion people... you somehow became <strong>my buffalo.</strong></li>
+                        <li>You are cute.</li>
+                        <li>Unfortunately... you're also a buffalo.</li>
+                        <li>You're not <em>a</em> buffalo.</li>
+                        <li>You're <strong>my</strong> buffalo.</li>
+                    </ul>
+                </div>
+
+                <!-- Terms & Conditions Card -->
+                <div class="scrapbook-card terms-card">
+                    <div class="card-washi"></div>
+                    <h3>📋 Terms & Conditions</h3>
+                    <ul class="checklist">
+                        <li><span class="check">✔</span> Listen to my nonsense.</li>
+                        <li><span class="check">✔</span> Tolerate my stupidity.</li>
+                        <li><span class="check">✔</span> Accept random memes.</li>
+                        <li><span class="check">✔</span> Stay forever.</li>
+                    </ul>
+                </div>
+
+                <!-- Future Quote Card -->
+                <div class="scrapbook-card quote-card">
+                    <div class="pin">📌</div>
+                    <p class="handwriting-quote">
+                        "If one day we're old and you're still annoying me... I'll know we did friendship right."
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Floating Sticky Note 3 & 4 -->
+        <div class="sticky-note sticky-3" style="--rotation: -6deg;">
+            <div class="pin">📌</div>
+            <p>❤️ Smile.</p>
+        </div>
+        <div class="sticky-note sticky-4" style="--rotation: 3deg;">
+            <div class="washi-tape"></div>
+            <p>☁️ Don't overthink.</p>
+        </div>
+
+        <!-- ================= THINGS I MISS (POLAROID CARDS) ================= -->
+        <section id="things-i-miss" class="polaroid-section scroll-reveal">
+            <div class="section-tag">🌸 Memories & Moments</div>
+            <h2 class="section-heading">Things I Miss</h2>
+            
+            <div class="polaroid-grid">
+                
+                <div class="polaroid-card" style="--tilt: -3deg;">
+                    <div class="polaroid-tape"></div>
+                    <div class="polaroid-img-wrapper">
+                        <img src="assets/images/photo_1.jpg" alt="Memory 1" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Our random conversations.</p>
+                </div>
+
+                <div class="polaroid-card" style="--tilt: 4deg;">
+                    <div class="polaroid-tape"></div>
+                    <div class="polaroid-img-wrapper">
+                        <img src="assets/images/photo_2.jpg" alt="Memory 2" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Roasting each other.</p>
+                </div>
+
+                <div class="polaroid-card" style="--tilt: -2deg;">
+                    <div class="polaroid-tape"></div>
+                    <div class="polaroid-img-wrapper">
+                        <img src="assets/images/photo_3.jpg" alt="Memory 3" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Calling you Buffalo.</p>
+                </div>
+
+                <div class="polaroid-card" style="--tilt: 5deg;">
+                    <div class="polaroid-tape"></div>
+                    <div class="polaroid-img-wrapper">
+                        <img src="assets/images/photo_4.jpg" alt="Memory 4" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Sending random reels.</p>
+                </div>
+
+                <div class="polaroid-card" style="--tilt: -4deg;">
+                    <div class="polaroid-tape"></div>
+                    <div class="polaroid-img-wrapper">
+                        <img src="assets/images/photo_5.jpg" alt="Memory 5" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Laughing for absolutely no reason.</p>
+                </div>
+
+                <div class="polaroid-card" style="--tilt: 3deg;">
+                    <div class="polaroid-tape"></div>
+                    <div class="polaroid-img-wrapper">
+                        <img src="assets/images/photo_6.jpg" alt="Memory 6" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Just having you around.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Floating Sticky Note 5 & 6 -->
+        <div class="sticky-note sticky-5" style="--rotation: 4deg;">
+            <div class="washi-tape"></div>
+            <p>🧸 I'm proud of you.</p>
+        </div>
+        <div class="sticky-note sticky-6" style="--rotation: -5deg;">
+            <div class="pin">📌</div>
+            <p>🌼 Keep shining.</p>
+        </div>
+
+        <!-- ================= LETTER 2 SECTION ================= -->
+        <section id="letter-2" class="letter-section scroll-reveal">
+            <div class="section-tag">💌 Letter 2</div>
+            <h2 class="section-heading">I Miss You</h2>
+
+            <div class="envelope-wrapper" id="envelope-2">
+                <div class="envelope-back"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-pocket"></div>
+
+                <div class="letter-paper soft-pink-paper">
+                    <div class="stamp">✈️📍</div>
+                    <div class="paper-header">
+                        <div class="date-tag">Haveri Distance Note</div>
+                        <h3 class="paper-title">Hey Buffalo,</h3>
+                    </div>
+
+                    <div class="letter-body typewriter-container" id="typewriter-2">
+                        <p>Can I be serious for just a minute?</p>
+                        <p>Ever since you went to Haveri, something has felt... different.</p>
+                        <p>I don't really say this often, but I've been missing you a lot. Like, <strong>a lot.</strong></p>
+                        <p>It's weird how one person can leave, and suddenly everything feels a little quieter.</p>
+                        <p>Sometimes something funny happens and my first thought is:</p>
+                        <p class="quoted-thought"><em>"I need to tell Avnii this."</em></p>
+                        <p>Then I remember you're in Haveri.</p>
+                        <p>I miss our random conversations.</p>
+                        <p>I miss our stupid arguments.</p>
+                        <p>I miss roasting you for absolutely no reason.</p>
+                        <p>I miss calling you Buffalo.</p>
+                        <p>Who am I supposed to bully now?</p>
+                        <p>Life gets busy.</p>
+                        <p>Distance is part of growing up.</p>
+                        <p>But that doesn't stop me from missing my best friend.</p>
+                        <p>Please don't become a stranger.</p>
+                        <p>Keep sending random messages.</p>
+                        <p>Keep annoying me.</p>
+                        <p>Because no matter how far apart we are...</p>
+                        <p class="highlight-line">You'll always be my favorite buffalo.</p>
+                        <p>I genuinely miss you.</p>
+                        <p class="letter-signature">--- Your forever annoying best friend ❤️</p>
+                    </div>
+                </div>
+            </div>
+            <div class="envelope-hint">✨ Click envelope to read letter ✨</div>
+        </section>
+
+        <!-- Floating Sticky Note 7 & 8 -->
+        <div class="sticky-note sticky-7" style="--rotation: -3deg;">
+            <div class="pin">📌</div>
+            <p>🦬 Buffalo Approved.</p>
+        </div>
+        <div class="sticky-note sticky-8" style="--rotation: 5deg;">
+            <div class="washi-tape"></div>
+            <p>✨ You're enough.</p>
+        </div>
+
+        <!-- ================= LETTER 3 SECTION ================= -->
+        <section id="letter-3" class="letter-section scroll-reveal">
+            <div class="section-tag">💙 Letter 3</div>
+            <h2 class="section-heading">A Small Request</h2>
+
+            <div class="envelope-wrapper" id="envelope-3">
+                <div class="envelope-back"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-pocket"></div>
+
+                <div class="letter-paper notebook-paper">
+                    <div class="notebook-holes">
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="paper-header">
+                        <div class="date-tag">From The Heart</div>
+                        <h3 class="paper-title">Hey Buffalo,</h3>
+                    </div>
+
+                    <div class="letter-body typewriter-container" id="typewriter-3">
+                        <p>There's something I've wanted to tell you for a while.</p>
+                        <p>Please don't be rude to me sometimes.</p>
+                        <p>I know you don't mean it.</p>
+                        <p>I know you're joking most of the time.</p>
+                        <p>But I'm actually a very sensitive person.</p>
+                        <p>Even if I laugh it off, sometimes I keep thinking about it afterwards.</p>
+                        <p>I overthink.</p>
+                        <p>I wonder if I did something wrong.</p>
+                        <p>I wonder if you're upset with me.</p>
+                        <p>It's just how I am.</p>
+                        <p>So if I'm ever quiet, it's usually because I'm trying to understand my own feelings---not because I'm angry with you.</p>
+                        <p>You're one of the people I care about the most.</p>
+                        <p>That's exactly why your words matter so much to me.</p>
+                        <p>So please...</p>
+                        <p class="gentle-request">Be a little gentle with this sensitive idiot.</p>
+                        <p>I'll always try to understand you, and I hope you'll understand me too.</p>
+                        <p>Now enough emotional stuff...</p>
+                        <p class="letter-closing">You're still my favorite buffalo.</p>
+                        <p class="letter-heart">❤️</p>
+                    </div>
+                </div>
+            </div>
+            <div class="envelope-hint">✨ Click notebook page to unfold ✨</div>
+        </section>
+
+        <!-- Floating Sticky Note 9 -->
+        <div class="sticky-note sticky-9" style="--rotation: -4deg;">
+            <div class="washi-tape"></div>
+            <p>💖 Thank you for existing.</p>
+        </div>
+
+        <!-- ================= FUN INTERACTIVE BUTTONS ZONE ================= -->
+        <section id="fun-zone" class="fun-section scroll-reveal">
+            <div class="section-tag">🎮 Interactive Playground</div>
+            <h2 class="section-heading">Fun Buffalo Buttons</h2>
+            <p class="fun-subtitle">Click around to unlock secret messages & buffalo reactions!</p>
+
+            <div class="fun-buttons-grid">
+                <button class="fun-btn dont-click-btn" id="btn-dont-click">
+                    <span class="btn-icon">🚫</span>
+                    <span class="btn-text">Don't Click</span>
+                </button>
+
+                <button class="fun-btn feed-btn" id="btn-feed-buffalo">
+                    <span class="btn-icon">🌾</span>
+                    <span class="btn-text">Feed Buffalo</span>
+                </button>
+
+                <button class="fun-btn meter-btn" id="btn-buffalo-meter">
+                    <span class="btn-icon">📊</span>
+                    <span class="btn-text">Buffalo Meter</span>
+                </button>
+
+                <button class="fun-btn counter-btn" id="btn-friendship-counter">
+                    <span class="btn-icon">⏳</span>
+                    <span class="btn-text">Friendship Counter</span>
+                </button>
+
+                <button class="fun-btn compliment-btn" id="btn-random-compliment">
+                    <span class="btn-icon">🎁</span>
+                    <span class="btn-text">Random Compliment</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Dynamic Interactive Modal for Popups -->
+        <div class="modal-overlay" id="modal-overlay">
+            <div class="modal-card glass-card" id="modal-card">
+                <button class="modal-close" id="modal-close" aria-label="Close popup">&times;</button>
+                <div class="modal-body" id="modal-body">
+                    <!-- Populated by script.js -->
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= FINAL LETTER SECTION ================= -->
+        <section id="final-letter" class="final-section scroll-reveal">
+            <div class="section-tag">💖 Final Letter</div>
+            
+            <div class="final-glass-card glass-card">
+                <div class="sparkle-decorator">✨🌸✨</div>
+                <h2 class="final-title">Thank You</h2>
+                
+                <div class="final-body">
+                    <p>For every conversation.</p>
+                    <p>Every laugh.</p>
+                    <p>Every random moment.</p>
+                    <p>Every memory.</p>
+                    <p class="highlight-p">Thank you for choosing to stay.</p>
+                    <p>Some people become friends.</p>
+                    <p>Some become family.</p>
+                    <p class="bold-p">You somehow became both.</p>
+                    <p>I don't know what the future holds.</p>
+                    <p>But I hope one thing never changes.</p>
+                    <p class="emphasized-us">Us.</p>
+                    <p class="celebrate-p">Happy Friendship Day.</p>
+                    <p class="celebrate-p">Happy Best Friend Day.</p>
+                    <p class="final-remember">And remember...</p>
+                    <p class="final-remember">No matter what happens...</p>
+                    
+                    <div class="ending-quote-box">
+                        <p class="ending-quote-text">You'll always be my favorite buffalo. 🦬❤️</p>
+                    </div>
+                    
+                    <p class="final-signoff">--- Vighnesh</p>
+                </div>
+
+                <button class="celebration-trigger-btn" id="celebrate-btn">
+                    🎉 Celebrate Our Friendship 🎉
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with ❤️ by <strong>Vighnesh</strong></p>
+        <p class="footer-sub">For Avnii Hema | Happy Friendship Day 🌸</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
